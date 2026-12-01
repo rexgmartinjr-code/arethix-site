@@ -8,30 +8,31 @@
 <nav class="main"><a href="../../index.html#apps" class="on">Apps &amp; Services</a><a href="../../index.html#about" class="hide-m">About</a><a href="../../support/index.html">Support</a><a href="../../index.html#contact" class="hide-m">Contact</a></nav></div></header>
 <main><div class="crumb"><div class="wrap"><a href="../../index.html">Arethix</a> &rsaquo; <a href="../../barbicane/index.html">Barbicane</a><h1>Barbicane Privacy Policy</h1></div></div>
 <section class="doc"><div class="wrap narrow">
-<p class="meta">Effective date:</p>
+<p class="meta">Effective date: December 1, 2026</p>
 <p>This policy explains what the Barbicane app for iPhone and Apple Watch (&ldquo;Barbicane&rdquo;) collects, why, who helps us run it, how long we keep it, and how you can delete it. Barbicane is made by <b>Arethix LLC</b>, a Texas limited liability company (&ldquo;Arethix,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;).</p>
-<div class="toc"><b>Summary.</b> Barbicane is for people 13 and older. Your birth month and year stay on your device. If you create an account we store your email (or Apple sign-in ID), display name and the things you choose to save. Purchases are handled by Apple. No ads, no analytics SDKs, no selling or sharing of personal data for advertising. You can delete your account in the app at any time.</div>
+<div class="toc"><b>Summary.</b> Barbicane is for people 13 and older. Your birth month and year stay on your device. You need an account to use Barbicane, so we store your email (or Apple sign-in ID), display name and the things you choose to save. Purchases are handled by Apple. No ads, no analytics SDKs, no selling or sharing of personal data for advertising. You can delete your account in the app at any time.</div>
 
 <h2>1. What we collect and why</h2>
 <table class="data"><tr><th>Data</th><th>When</th><th>Why</th><th>Where it lives</th></tr>
 <tr><td>Birth month and year</td><td>First launch</td><td>Only to confirm you are 13 or older. Under 13, the app stops and saves nothing.</td><td>Your device only</td></tr>
-<tr><td>Email address, or Sign in with Apple identifier (Apple may give us a private relay email)</td><td>If you create an account</td><td>To sign you in and keep your account</td><td>Supabase (our backend)</td></tr>
+<tr><td>Email address, or Sign in with Apple identifier (Apple may give us a private relay email)</td><td>When you create your account (required to use the app)</td><td>To sign you in and keep your account</td><td>Supabase (our backend)</td></tr>
 <tr><td>Display name</td><td>If you set one</td><td>Shown with your trivia scores and feature requests</td><td>Supabase</td></tr>
-<tr><td>Trivia scores</td><td>When you play signed in</td><td>Leaderboards. <b>Scores and display name appear on a public board.</b></td><td>Supabase</td></tr>
+<tr><td>Trivia scores</td><td>When you finish a trivia run, at any level</td><td>Leaderboards. <b>Scores and display name appear on a public board.</b></td><td>Supabase</td></tr>
 <tr><td>Feature requests and votes</td><td>If you post or vote</td><td>Product feedback</td><td>Supabase</td></tr>
 <tr><td>Launch watch list and alert settings</td><td>If you turn on alerts</td><td>To send the alerts you chose</td><td>Supabase</td></tr>
 <tr><td>Push notification token</td><td>If you allow notifications</td><td>To deliver launch and new-trivia alerts</td><td>Supabase; delivered via Expo and Apple Push Notification service</td></tr>
 <tr><td>Purchase records (product, store, purchase and expiry dates, subscription status, and a transaction record linked to your account ID)</td><td>If you buy Barbicane Plus</td><td>To unlock Plus, restore purchases, and handle refunds and support</td><td>Apple, RevenueCat, and Supabase</td></tr>
-<tr><td>Trivia question reports (question, reason, optional comment up to 300 characters, and a one-way hash of your IP address for rate limiting)</td><td>If you report a question</td><td>To fix wrong questions and prevent abuse. Not linked to your account.</td><td>Supabase, deleted after 24 months</td></tr>
+<tr><td>Trivia question reports (question, reason, and an optional comment up to 300 characters)</td><td>If you report a question</td><td>To fix wrong questions and prevent abuse. Linked to your account ID so we can limit repeat reports.</td><td>Supabase, deleted after 24 months. If you delete your account, the report stays but is no longer linked to you.</td></tr>
+<tr><td>Player reports and blocks (who you reported or blocked, and the reason)</td><td>If you report or block another player on the leaderboard</td><td>To keep the leaderboard safe and to hide players you block</td><td>Supabase. Deleted with your account, except that a report you made about someone else is kept without your ID.</td></tr>
 <tr><td>Location</td><td>Only if you allow it, while using the app</td><td>To work out when the International Space Station passes over you. Calculated on your device and not sent to us.</td><td>Your device only</td></tr>
 <tr><td>Calendar access</td><td>Only if you tap add-to-calendar</td><td>To add launch windows to your calendar. We don&rsquo;t read or upload your calendar.</td><td>Your device</td></tr>
-<tr><td>Technical request data (IP address, app version, time)</td><td>When the app loads launch data, news or trivia</td><td>Ordinary server logs needed to run and secure the service. Trivia refresh requests don&rsquo;t include a user ID or device ID.</td><td>Our hosting providers&rsquo; logs</td></tr>
+<tr><td>Technical request data (IP address, app version, time)</td><td>When the app loads launch data, news or trivia</td><td>Ordinary server logs needed to run and secure the service. Trivia refresh requests don&rsquo;t include a user ID or device ID.</td><td>Our hosting providers&rsquo; logs (Supabase keeps its request logs for 7 days)</td></tr>
 </table>
-<p>Trivia progress, alert toggles and similar settings are stored on your device. We don&rsquo;t use advertising, analytics or tracking SDKs, and we don&rsquo;t track you across other companies&rsquo; apps or websites.</p>
+<p>Trivia progress, alert toggles and similar settings are kept on your device; the score from each finished trivia run is also sent to our servers for the leaderboards. We don&rsquo;t use advertising, analytics or tracking SDKs, and we don&rsquo;t track you across other companies&rsquo; apps or websites.</p>
 
 <h2>2. Service providers</h2>
 <p>We share data only with providers that help us run Barbicane, only for that purpose:</p>
-<ul><li><b>Supabase</b> &mdash; database, sign-in and server functions.</li>
+<ul><li><b>Supabase</b> &mdash; database, sign-in and server functions. Our Supabase project is hosted in Amazon Web Services&rsquo; US East (N. Virginia, USA) region, so your data is stored and processed in the United States.</li>
 <li><b>Apple</b> &mdash; Sign in with Apple, App Store payments, push notifications.</li>
 <li><b>RevenueCat</b> &mdash; checks App Store receipts and tracks subscription status.</li>
 <li><b>Expo</b> &mdash; sends push notifications to Apple&rsquo;s push service.</li></ul>
@@ -45,20 +46,21 @@
 <h2>4. How long we keep data</h2>
 <ul><li>Account data, scores, requests, alert settings: until you delete your account.</li>
 <li>Push tokens: removed when you sign out, delete your account, or the token is replaced.</li>
-<li>Purchase records: removed from our database when you delete your account. Apple and RevenueCat keep their own transaction records as required for accounting, tax and fraud prevention.</li>
+<li>Purchase records: removed from our database when you delete your account. Apple and RevenueCat keep their own transaction records as required for accounting, tax and fraud prevention; deleting your account does not erase those.</li>
 <li>Trivia question reports: 24 months.</li>
+<li>Server request logs: 7 days at Supabase.</li>
 <li>On-device data: until you delete the app or clear its data.</li></ul>
 
 <h2>5. Deleting your account and data</h2>
 <ol class="steps"><li>Open Barbicane and go to <b>More &rsaquo; Settings &rsaquo; Delete account</b>.</li>
 <li>Type <b>DELETE</b> and confirm.</li>
-<li>Your account and associated data are deleted from our servers right away, including your scores, requests, votes, watch list, alert settings and push tokens.</li></ol>
+<li>Your account and associated data are deleted from our servers right away, including your sign-in account, scores, requests, votes, watch list, alert settings, push tokens, player blocks and purchase records.</li></ol>
 <p>Can&rsquo;t get into the app? Email <a href="mailto:info@arethix.com?subject=Barbicane%20account%20deletion">info@arethix.com</a> from the address on your account with the subject &ldquo;Barbicane account deletion.&rdquo; We&rsquo;ll verify it&rsquo;s you and delete your data within 30 days.</p>
 <p>If you used Sign in with Apple, you can also stop using it for Barbicane in iPhone Settings &rsaquo; [your name] &rsaquo; Sign in with Apple.</p>
 <p>You can turn off notifications, location and calendar access at any time in iPhone Settings, and the app keeps working.</p>
 
 <h2>6. Children</h2>
-<p>Barbicane is for people 13 and older and is not in Apple&rsquo;s Kids category. The age screen blocks anyone under 13, and we don&rsquo;t knowingly collect personal information from children under 13. If you believe a child under 13 has given us information, email us and we will delete it.</p>
+<p>Barbicane is for people 13 and older and is not in Apple&rsquo;s Kids category. The age screen blocks anyone under 13, and we don&rsquo;t knowingly collect personal information from children under 13. The Cadet trivia level is simply the easiest difficulty, not a children&rsquo;s mode: it needs the same account and age check as every other level and collects nothing beyond what an account needs, plus the scores and display name shown on the leaderboard. If you believe a child under 13 has given us information, email us and we will delete it.</p>
 
 <h2>7. Security</h2>
 <p>Data is sent over encrypted connections and protected by access controls on our servers. No system is perfectly secure, but we work to protect your information.</p>
@@ -70,10 +72,10 @@
 <p>If we change this policy in a meaningful way, we&rsquo;ll update the date above and tell you in the app before the change applies.</p>
 
 <h2>10. Contact</h2>
-<p>Arethix LLC &middot; Danvers, Massachusetts &middot; <a href="mailto:info@arethix.com">info@arethix.com</a></p>
+<p>Arethix LLC &middot; <a href="mailto:info@arethix.com">info@arethix.com</a><br>Address for legal notices: c/o Northwest Registered Agent, LLC, 5900 Balcones Drive, Suite 100, Austin, TX 78731, USA</p>
 </div></section>
 </main>
 <footer class="site"><div class="wrap cols">
-<div><img class="wm" src="../../assets/brand/arethix-wordmark-mono-white.svg" alt="Arethix"><br>Arethix LLC · a Texas limited liability company<br>Danvers, Massachusetts · <a href="mailto:info@arethix.com">info@arethix.com</a></div>
+<div><img class="wm" src="../../assets/brand/arethix-wordmark-mono-white.svg" alt="Arethix"><br>Arethix LLC · a Texas limited liability company · Austin, TX<br><a href="mailto:info@arethix.com">info@arethix.com</a></div>
 <div><a href="../../index.html#apps">Apps &amp; Services</a><a href="../../index.html#about">About</a><a href="../../support/index.html">Support</a><a href="../../privacy/index.html">Privacy</a><a href="../../index.html#contact">Contact</a><br><br>© 2026 Arethix LLC. All rights reserved.</div></div></footer>
 </body></html>
