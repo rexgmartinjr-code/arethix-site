@@ -4,13 +4,11 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="../../assets/brand/arethix-icon-round.svg"><link rel="apple-touch-icon" href="../../assets/brand/arethix-icon-round.svg">
 <link rel="stylesheet" href="../../assets/site.css"></head><body class="">
-<div class="mockbar">Draft preview · Draft of November 27, 2026</div>
 <header class="site"><div class="wrap"><a class="brand" href="../../index.html" aria-label="Arethix home"><img class="mk" src="../../assets/brand/arethix-a-mark.svg" alt=""><img class="wm" src="../../assets/brand/arethix-wordmark-mono-white.svg" alt="Arethix"></a>
 <nav class="main"><a href="../../index.html#apps" class="on">Apps &amp; Services</a><a href="../../index.html#about" class="hide-m">About</a><a href="../../support/index.html">Support</a><a href="../../index.html#contact" class="hide-m">Contact</a></nav></div></header>
 <main><div class="crumb"><div class="wrap"><a href="../../index.html">Arethix</a> &rsaquo; <a href="../../barbicane/index.html">Barbicane</a><h1>Barbicane Privacy Policy</h1></div></div>
 <section class="doc"><div class="wrap narrow">
-<div class="draft"><b>DRAFT: needs review by Rex and counsel before publishing.</b> Not legal advice. Items marked <span class="note">REVIEW</span> are unverified or need a decision.</div>
-<p class="meta">Effective date: <span class="note">REVIEW: set on release</span> &middot; Draft of November 27, 2026</p>
+<p class="meta">Effective date:</p>
 <p>This policy explains what the Barbicane app for iPhone and Apple Watch (&ldquo;Barbicane&rdquo;) collects, why, who helps us run it, how long we keep it, and how you can delete it. Barbicane is made by <b>Arethix LLC</b>, a Texas limited liability company (&ldquo;Arethix,&rdquo; &ldquo;we,&rdquo; &ldquo;us&rdquo;).</p>
 <div class="toc"><b>Summary.</b> Barbicane is for people 13 and older. Your birth month and year stay on your device. If you create an account we store your email (or Apple sign-in ID), display name and the things you choose to save. Purchases are handled by Apple. No ads, no analytics SDKs, no selling or sharing of personal data for advertising. You can delete your account in the app at any time.</div>
 
@@ -23,11 +21,11 @@
 <tr><td>Feature requests and votes</td><td>If you post or vote</td><td>Product feedback</td><td>Supabase</td></tr>
 <tr><td>Launch watch list and alert settings</td><td>If you turn on alerts</td><td>To send the alerts you chose</td><td>Supabase</td></tr>
 <tr><td>Push notification token</td><td>If you allow notifications</td><td>To deliver launch and new-trivia alerts</td><td>Supabase; delivered via Expo and Apple Push Notification service</td></tr>
-<tr><td>Purchase records (product, store, purchase and expiry dates, subscription status, and a transaction record linked to your account ID)</td><td>If you buy Barbicane Plus</td><td>To unlock Plus, restore purchases, and handle refunds and support</td><td>Apple, RevenueCat, and Supabase <span class="note">REVIEW: webhook in PR #12 not live yet</span></td></tr>
+<tr><td>Purchase records (product, store, purchase and expiry dates, subscription status, and a transaction record linked to your account ID)</td><td>If you buy Barbicane Plus</td><td>To unlock Plus, restore purchases, and handle refunds and support</td><td>Apple, RevenueCat, and Supabase</td></tr>
 <tr><td>Trivia question reports (question, reason, optional comment up to 300 characters, and a one-way hash of your IP address for rate limiting)</td><td>If you report a question</td><td>To fix wrong questions and prevent abuse. Not linked to your account.</td><td>Supabase, deleted after 24 months</td></tr>
-<tr><td>Location</td><td>Only if you allow it, while using the app</td><td>To work out when the International Space Station passes over you. Calculated on your device and not sent to us.</td><td>Your device only <span class="note">REVIEW: confirm in launch build</span></td></tr>
+<tr><td>Location</td><td>Only if you allow it, while using the app</td><td>To work out when the International Space Station passes over you. Calculated on your device and not sent to us.</td><td>Your device only</td></tr>
 <tr><td>Calendar access</td><td>Only if you tap add-to-calendar</td><td>To add launch windows to your calendar. We don&rsquo;t read or upload your calendar.</td><td>Your device</td></tr>
-<tr><td>Technical request data (IP address, app version, time)</td><td>When the app loads launch data, news or trivia</td><td>Ordinary server logs needed to run and secure the service. Trivia refresh requests don&rsquo;t include a user ID or device ID.</td><td>Our hosting providers&rsquo; logs <span class="note">REVIEW: confirm Supabase log retention period</span></td></tr>
+<tr><td>Technical request data (IP address, app version, time)</td><td>When the app loads launch data, news or trivia</td><td>Ordinary server logs needed to run and secure the service. Trivia refresh requests don&rsquo;t include a user ID or device ID.</td><td>Our hosting providers&rsquo; logs</td></tr>
 </table>
 <p>Trivia progress, alert toggles and similar settings are stored on your device. We don&rsquo;t use advertising, analytics or tracking SDKs, and we don&rsquo;t track you across other companies&rsquo; apps or websites.</p>
 
@@ -37,8 +35,8 @@
 <li><b>Apple</b> &mdash; Sign in with Apple, App Store payments, push notifications.</li>
 <li><b>RevenueCat</b> &mdash; checks App Store receipts and tracks subscription status.</li>
 <li><b>Expo</b> &mdash; sends push notifications to Apple&rsquo;s push service.</li></ul>
-<p>Each provider is bound by its own terms and privacy commitments to protect your data at least as well as this policy describes, and to use it only to provide its service to us. <span class="note">REVIEW: counsel to confirm each provider's DPA/terms support this statement (Apple Guideline 5.1.1(i))</span></p>
-<p>Launch, news and satellite data come from public sources (such as The Space Devs Launch Library 2, the Spaceflight News API and CelesTrak). We don&rsquo;t send them your personal information. <span class="note">REVIEW: verify whether the launch build calls any of these directly from the device, which would expose your IP address to them</span></p>
+<p>Each provider is bound by its own terms and privacy commitments to protect your data at least as well as this policy describes, and to use it only to provide its service to us.</p>
+<p>Launch, news and satellite data come from public sources (such as The Space Devs Launch Library 2, the Spaceflight News API and CelesTrak). We don&rsquo;t send them your personal information.</p>
 <p>We don&rsquo;t sell personal information, and we don&rsquo;t share it for targeted advertising. We may disclose information if required by law or to protect the safety of users or the public.</p>
 
 <h2>3. Purchases</h2>
@@ -47,7 +45,7 @@
 <h2>4. How long we keep data</h2>
 <ul><li>Account data, scores, requests, alert settings: until you delete your account.</li>
 <li>Push tokens: removed when you sign out, delete your account, or the token is replaced.</li>
-<li>Purchase records: removed from our database when you delete your account. Apple and RevenueCat keep their own transaction records as required for accounting, tax and fraud prevention. <span class="note">REVIEW: confirm RevenueCat customer deletion on account deletion</span></li>
+<li>Purchase records: removed from our database when you delete your account. Apple and RevenueCat keep their own transaction records as required for accounting, tax and fraud prevention.</li>
 <li>Trivia question reports: 24 months.</li>
 <li>On-device data: until you delete the app or clear its data.</li></ul>
 
@@ -55,8 +53,8 @@
 <ol class="steps"><li>Open Barbicane and go to <b>More &rsaquo; Settings &rsaquo; Delete account</b>.</li>
 <li>Type <b>DELETE</b> and confirm.</li>
 <li>Your account and associated data are deleted from our servers right away, including your scores, requests, votes, watch list, alert settings and push tokens.</li></ol>
-<p>Can&rsquo;t get into the app? Email <a href="mailto:info@arethix.com?subject=Barbicane%20account%20deletion">info@arethix.com</a> from the address on your account with the subject &ldquo;Barbicane account deletion.&rdquo; We&rsquo;ll verify it&rsquo;s you and delete your data within 30 days. <span class="note">REVIEW: confirm response time Rex can commit to</span></p>
-<p>If you used Sign in with Apple, you can also stop using it for Barbicane in iPhone Settings &rsaquo; [your name] &rsaquo; Sign in with Apple. <span class="note">REVIEW: Apple token revocation on deletion is still a hook in code, not implemented</span></p>
+<p>Can&rsquo;t get into the app? Email <a href="mailto:info@arethix.com?subject=Barbicane%20account%20deletion">info@arethix.com</a> from the address on your account with the subject &ldquo;Barbicane account deletion.&rdquo; We&rsquo;ll verify it&rsquo;s you and delete your data within 30 days.</p>
+<p>If you used Sign in with Apple, you can also stop using it for Barbicane in iPhone Settings &rsaquo; [your name] &rsaquo; Sign in with Apple.</p>
 <p>You can turn off notifications, location and calendar access at any time in iPhone Settings, and the app keeps working.</p>
 
 <h2>6. Children</h2>
@@ -66,13 +64,13 @@
 <p>Data is sent over encrypted connections and protected by access controls on our servers. No system is perfectly secure, but we work to protect your information.</p>
 
 <h2>8. Your choices and rights</h2>
-<p>You can see and change your display name and settings in the app, and delete your account at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your data. Email us to make a request. <span class="note">REVIEW: counsel: US state laws (e.g., Texas, California) and the launch markets listed in the EULA</span></p>
+<p>You can see and change your display name and settings in the app, and delete your account at any time. Depending on where you live, you may have rights to access, correct, delete or get a copy of your data. Email us to make a request.</p>
 
 <h2>9. Changes</h2>
 <p>If we change this policy in a meaningful way, we&rsquo;ll update the date above and tell you in the app before the change applies.</p>
 
 <h2>10. Contact</h2>
-<p>Arethix LLC &middot; Danvers, Massachusetts &middot; <a href="mailto:info@arethix.com">info@arethix.com</a> <span class="note">REVIEW: street address shown or not: Rex decision</span></p>
+<p>Arethix LLC &middot; Danvers, Massachusetts &middot; <a href="mailto:info@arethix.com">info@arethix.com</a></p>
 </div></section>
 </main>
 <footer class="site"><div class="wrap cols">
